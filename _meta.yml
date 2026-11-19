@@ -1,0 +1,10 @@
+name: Contemporary Gig
+description: Loud and high-energy — black ground, acid accent and oversized condensed caps that bleed to the edges. For gig venues, clubs and live-music rooms.
+accent_color: "#d4ff32"
+preview_image: null
+
+# Editable content slots (#1090). Canonical keys shared across templates.
+content:
+  - { key: hero_image, label: "Hero / background image", type: image,    scope: setting }
+  - { key: tagline,    label: "Strapline",                type: text,     scope: setting, required: true }
+  - { key: home_intro, label: "Welcome blurb",            type: richtext, scope: snippet,  required: false }
